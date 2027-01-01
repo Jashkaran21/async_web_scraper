@@ -12,7 +12,7 @@ Concurrency 10: 482/500 pages OK in 10.9s
 Concurrency 50: 490/500 pages OK in 2.5s
 Concurrency 100: 487/500 pages OK in 1.4s
 
-About 10x faster than fetching one page at a time.
+About 75x faster than fetching one page at a time.
 
 ## How it works
 - `asyncio.Semaphore` limits how many requests run at the same time
